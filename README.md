@@ -1,4 +1,4 @@
-# 🇲🇴 Hi there, I'm Rong Xia 🍤🌺🐛👻 
+# 🇲🇴🇭🇰 Hi there, I'm Rong Xia 🍤🌺🐛👻 
 
 🎓 **Education:**  
 - **Columbia University**  : MA in Quantitative Methods in Social Sciences （Continuing...📑💻)  
@@ -32,4 +32,4 @@
 - Photography 📷 : [500px Portfolio](https://500px.com/p/xia46268?view=photos) | [YouTube Channel](https://www.youtube.com/@RongExpression)
 - Travelling 🌍 : 🇨🇳🇯🇵🇮🇩🇸🇬🇲🇾🇦🇪🇷🇺🇮🇷🇰🇷  🇫🇷🇨🇭🇩🇪🇦🇹🇭🇺🇨🇿🇸🇰🇬🇧🇳🇴🇬🇷🇱🇺🇮🇸🇪🇸🇵🇹🇵🇱  🇺🇸🇨🇦🇲🇽🇨🇺🇵🇦🇸🇻🇬🇹  🇦🇷🇦🇶🇨🇴  🇿🇦🇳🇦🇺🇬🇹🇿🇰🇪 | Join me 🙋 -> 🇯🇴 🇫🇴🇬🇱🇮🇹🇳🇱🇧🇪🇹🇷🇲🇪🇭🇷  🇵🇪🇧🇷🇨🇱🇪🇨🇻🇪  🇲🇺🇪🇬🇲🇦🇲🇷  🇳🇿🇦🇺🇻🇺
 
-📫 **Contact Me:**  [LinkedIn](https://www.linkedin.com/in/rong-xia-ba2622288/) | [Email](mailto:rx2255@columbia.edu)
+📫 **Contact Me:**  [LinkedIn](https://www.linkedin.com/in/rong-xia-ba2622288/) | [Email](mailto:xia46268@gmail.com)
