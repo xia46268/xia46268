@@ -30,6 +30,6 @@
 
 📸 **Hobbies:**  
 - Photography 📷 : [500px Portfolio](https://500px.com/p/xia46268?view=photos) | [YouTube Channel](https://www.youtube.com/@RongExpression)
-- Travelling 🌍 : 🇨🇳🇯🇵🇮🇩🇸🇬🇲🇾🇦🇪🇷🇺🇮🇷🇰🇷  🇫🇷🇨🇭🇩🇪🇦🇹🇭🇺🇨🇿🇸🇰🇬🇧🇳🇴🇬🇷🇱🇺🇮🇸🇪🇸🇵🇹🇵🇱  🇺🇸🇨🇦🇲🇽🇨🇺🇵🇦🇸🇻🇬🇹  🇦🇷🇦🇶🇨🇴  🇿🇦🇳🇦🇺🇬🇹🇿🇰🇪 | Join me 🙋 -> 🇯🇴 🇫🇴🇬🇱🇮🇹🇳🇱🇧🇪🇹🇷🇲🇪🇭🇷  🇵🇪🇧🇷🇨🇱🇪🇨🇻🇪  🇲🇺🇪🇬🇲🇦🇲🇷  🇳🇿🇦🇺🇻🇺
+- Travelling 🌍 : 🇨🇳🇯🇵🇮🇩🇸🇬🇲🇾🇦🇪🇷🇺🇮🇷🇰🇷🇹🇭🇰🇭🇻🇳🇱🇰🇯🇴🇮🇱🇵🇸  🇫🇷🇨🇭🇩🇪🇦🇹🇭🇺🇨🇿🇸🇰🇬🇧🇳🇴🇬🇷🇱🇺🇮🇸🇪🇸🇵🇹🇵🇱  🇺🇸🇨🇦🇲🇽🇨🇺🇵🇦🇸🇻🇬🇹  🇦🇷🇦🇶🇨🇴  🇿🇦🇳🇦🇺🇬🇹🇿🇰🇪 | Join me 🙋 -> 🇫🇴🇬🇱🇮🇹🇳🇱🇧🇪🇹🇷🇲🇪🇭🇷  🇵🇪🇧🇷🇨🇱🇪🇨🇻🇪  🇲🇺🇪🇬🇲🇦🇲🇷  🇳🇿🇦🇺🇻🇺
 
 📫 **Contact Me:**  [LinkedIn](https://www.linkedin.com/in/rong-xia-ba2622288/) | [Email](mailto:xia46268@gmail.com)
